@@ -837,6 +837,23 @@ $A\div B$ & 0,254264 & 0,413680 & $[0{,}0420;\ 0{,}3835]$ & 0,1423 \\
 \label{fig:scr-points}
 \end{figure}
 
+\begin{samepage}
+На том же наборе установите ползунок «$\alpha$-срез» на $0{,}76$ и сравните
+два положения фильтра «Самые широкие, \%» на вкладке «Точки (m, l)»
+(рис.~\ref{fig:width-filter}). При 0\% видны все 150 величин. При 76\%
+остаются 13 величин с длиной сечения больше $0{,}76 l_{\max}\approx 0{,}511$.
+Принадлежность к кластерам сохраняется.
+\par\nopagebreak
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{fig/width-filter.pdf}
+\caption{Сечения при $\alpha=0{,}76$ с фильтром ширины 0\% и 76\%.
+Пунктир показывает порог длины при 76\%}
+\label{fig:width-filter}
+\end{figure}
+\end{samepage}
+
 Теперь выберите режим «Диаметр ≤ порога», введите порог 1.0 и снова нажмите «Кластеры». Кластеры 1 и 2 из предыдущего разбиения имели диаметр больше 1, поэтому каждый из них распадается на два. Получается пять кластеров (табл.~\ref{tab:th}), и диаметр каждого не превышает порога.
 
 \begin{table}[H]
@@ -919,6 +936,7 @@ $ python -m zfuzzy --demo --n 150 --seed 42 --threshold 1.0
 
 \noindent\url{https://github.com/oryce/mai-nl-7-sem}
 
-PDF пояснительной записки можно скачать в разделе Actions выбранного запуска из артефакта \code{zfuzzy-report}.
+Готовый PDF пояснительной записки доступен в
+\href{https://github.com/oryce/mai-nl-7-sem/releases/latest}{разделе Releases} репозитория.
 
 \end{document}

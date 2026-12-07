@@ -6,6 +6,8 @@
 числу групп или по ограничению диаметра. К библиотеке прилагаются графический
 интерфейс и консольная демонстрация.
 
+[Скачать пояснительную записку (PDF)](https://github.com/oryce/mai-nl-7-sem/releases/latest/download/zfuzzy-illustrated.pdf)
+
 ## Запуск
 
 Нужны Python 3.10+ и [uv](https://docs.astral.sh/uv/). Из корня репозитория
@@ -57,4 +59,5 @@ latexmk -xelatex -file-line-error -halt-on-error -interaction=nonstopmode -outdi
 [GitHub Actions](https://github.com/oryce/mai-nl-7-sem/actions) при каждом
 push и pull request выполняются проверки Python и сборка в контейнере
 [TeX Live](https://github.com/marketplace/actions/github-action-with-texlive).
-Готовый PDF доступен в артефакте `zfuzzy-report` на странице запуска.
+PDF каждой сборки сохраняется в артефакте `zfuzzy-report` на странице
+запуска. Опубликованная версия доступна без входа в GitHub по ссылке в начале README.
